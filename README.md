@@ -18,6 +18,7 @@ Just a random nerd who loves to play out in the garage, automating workflows, an
 
 **SCGJWD (BPD)**
 - Make the founder's dream come true
+- Propose and execute new business development initiatives that reduce costs, generate revenue, streamline workflows, and drive digital transformation.
 - Integrate technology into the global supply chain (logistics, warehousing, freight, import/export, customs, etc.)
 
 **PWI GROUPS (PWI-NEXTS)** — I'm used to work full-time here. Things I've done here:
